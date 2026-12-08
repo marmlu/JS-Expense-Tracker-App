@@ -52,7 +52,6 @@ transactionForm.addEventListener("submit", function (event) {
   }
 
   if (editingTransactionId !== null) {
-    console.log("Editing ID:", editingTransactionId);
     const targetEditIndex = transactionArray.findIndex(function (target) {
       return target.id === editingTransactionId;
     });
